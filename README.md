@@ -6,6 +6,6 @@
 
 Small Python entry for Last Cookie Excuse: A One-Line Comedy Bout on make.fun. It writes one original one-line excuse for eating the last Christmas cookie to `/output/entry.txt`.
 
-Run `python3 -P -s main.py` with Python 3.13, standard library only.
+Execute `python3 -P -s main.py` under Python 3.13; it uses only the standard library.
 
 Made for [make.fun](https://make.fun/?ref=dag7cr1j&utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47).
